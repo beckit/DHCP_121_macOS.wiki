@@ -10,7 +10,8 @@ Contributions and usage reports are quite welcome.
        (would do sed -i otherwise, may explore how safe regex + sed really is for this use case in future)
 * [ ] explore one file download (base64 encode or?)
 * [ ] finish exploring clickable installer/uninstallers
-** [ ] make an icon, give project a better name "DHCP Static routes for old macOS" is wordy but about right.
+* [ ] related to clickable installer: make an icon
+* [ ] maybe give project a better name - "DHCP Static routes for old macOS" is wordy but about right... but better than what its called today (DHCP_121_macOS?)
 * [ ] explore pattern cleanup (functional cleanup or go with an object)
 
 
