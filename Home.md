@@ -16,10 +16,7 @@ Contributions and usage reports are quite welcome.
 
 
 ## Testing Status ##
-
-* [x] = working, tested
-* [ ] = I need access to these 
-        (I am working on creating a virtual machine of each macOS version for most of the rest of the testing)
+I am working on creating a virtual machine of each macOS version for most of the rest of dev and test
 
 ### MacOS ###
 * [x] El Capitan
