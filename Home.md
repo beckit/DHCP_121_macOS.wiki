@@ -1,9 +1,4 @@
-Welcome to the DHCP_121_macOS wiki!
-
-Contributions and usage reports are quite welcome.
-  
-[x] recently done, leaving for notes
-[ ] not done yet
+Welcome to the DHCP_121_macOS wiki!  Contributions and usage reports are quite welcome.
 
 ## To Do ##
 * [x] Force option 121 requests on Yosemite without regex 
